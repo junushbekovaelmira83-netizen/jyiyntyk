@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+#header{
+    .container{
+        .header{
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            height: 60px;
+            a{
+                margin-left: 30px;
+                font-size: 20px;
+                color: #000000;
+                font-weight: 500;
+            }
+            ion-icon{
+                color: #000000;
+                font-size: ;
+        }
+    }
+}
+}
+
+#hero{
+    .container{
+        .hero{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 100px;
+            .hero-text{
+                max-width: 600px;
+                h1{
+                    font-size: 44px;
+                    font-weight: 700;
+                    margin-bottom: 20px;
+                    line-height: 60px;
+                }
+                p{
+                    font-size: 16px;
+                    font-weight: 400;
+                    margin-bottom: 30px;
+                    line-height: 24px;
+                }
+                button{
+                    display: inline-block;
+                    padding: 10px 20px;
+                    background-color: #FF6464;
+                    color: #ffffff;
+                    border-radius: 5px;
+                    font-size: 20px;
+                    font-weight: 500;
+                    border: none;
+
+                }
+            }
+            .hero-image{
+                img{
+                    width: 300px;
+                    height: auto;
+                    border-radius: 990px;
+                }
+            }
+        }
+    }
+}
+
+#card{
+                background: #EDF7FA;
+    .container{
+    
+        .card{
+            margin-top: 100px;
+            .card-hed{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 40px;
+                h3{
+                    font-size: 32px;
+                    font-weight: 700;
+                    margin-top: 30px;
+                }
+                a{
+                    margin-top: 30px;
+                    font-size: 16px;
+                    color: #FF6464;
+                    font-weight: 500;
+                }
+            }
+            .card-1-2{
+                display: flex;
+                justify-content: space-between;
+                gap: 20px;
+            }
+            .card1, .card2{
+                background: #FFFFFF;
+                width: 35%;
+                padding: 20px;
+                border: 1px solid #D3E3E8;
+                border-radius: 10px;
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                margin-bottom: 50px;
+                h1{
+                    font-size: 28px;
+                    font-weight: 700;
+                    margin-bottom: 15px;
+                    line-height: 36px;
+                }
+                .date, .date2{
+                    display: flex;
+                    gap: 20px;
+                    span{
+                        font-size: 14px;
+                        color: #21243D;
+                    }
+                }
+                p{
+                    font-size: 16px;
+                    color: #21243D;
+                    line-height: 24px;
+                }
+            }
+        }
+    }
+}
+
+#work{
+    .container{
+        .work{
+            margin-top: 20px;
+            hr{
+                margin-top: 25px;
+            }
+            h3{
+                font-size: 32px;
+                font-weight: 700;
+                margin-bottom: 40px;
+            }
+            .Dashboard{
+                display: flex;
+                gap: 50px;
+                img{
+                    width: 20%;
+                    height: auto;
+                    border-radius: 10px;
+                }
+            }
+            .MO{
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+                h1{
+                    font-size: 30px;
+                    font-weight: 700;
+                }
+                span{
+                    display: flex;
+                    align-items: center;
+                    font-size: 16px;
+                    gap: 20px;
+                    h4{
+                        font-weight: 400;
+                        font-size: 20px;
+                        color: #8695A4;
+                    }
+                    h1{
+                        font-weight: 900;
+                        font-size: 18px;
+                        color: #FFFFFF;
+                        background: #142850;
+                        padding: 6px 15px;
+                        border-radius: 25px;
+                    }
+                }
+                p{
+                    font-size: 16px;
+                    line-height: 24px;
+                    color: #21243D;
+                    font-weight: 400;
+            }
+            }
+            .Illustration{
+                margin-top: 25px;
+                display: flex;
+                gap: 50px;
+                img{
+                    width: 20%;
+                    height: auto;
+                    border-radius: 10px;
+                }
+            }
+            .Typography{
+                margin-top: 25px;
+                display: flex;
+                gap: 50px;
+                img{
+                    width: 20%;
+                    height: auto;
+                    border-radius: 10px;
+            }
+        }
+    }
+}
+}
+
+#footer{
+    .container{
+        .footer{
+            margin-top: 100px;
+            padding: 20px 0;
+            border-top: 1px solid #D3E3E8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            .icon{
+                font-size: 24px;
+                color: #21243D;
+                display: flex;
+                gap: 20px;
+            }
+            p{
+                font-size: 16px;
+                color: #21243D;
+            }
+        }
+    }
+}
